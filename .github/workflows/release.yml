@@ -8,6 +8,9 @@ on:
 
 permissions:
   contents: write
+  # auto writes the prerelease version into the merged PR body (PATCH /issues/:pr)
+  issues: write
+  pull-requests: write
   # npm trusted publishing (OIDC), no NPM_TOKEN needed
   id-token: write
 

@@ -76,6 +76,19 @@ These schemes will not be affected by the toolbar toggle state.
 By default, the schemes are displayed in a column layout. If you need them side by side, add the `sbpst-row` class to the `sbpst-scheme_preview` container, and both themes will be arranged horizontally.
 
 
+### Docs with Iframe Stories
+
+Stories rendered in iframes on docs pages (`parameters.docs.story.inline: false`) follow the toolbar toggle as well, no extra configuration needed:
+
+```js
+export default {
+	parameters: {
+		docs: { story: { inline: false, height: '160px' } },
+	},
+};
+```
+
+
 ## Configuration
 
 This addon adds the following parameters to Storybook under the `previewSchemeToggler` namespace:

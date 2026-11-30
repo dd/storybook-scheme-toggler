@@ -7,7 +7,7 @@ import type {
 import { global } from '@storybook/global';
 
 import { PARAM_KEY } from './constants';
-import { addStyles, clearStyles, getScheme, setScheme } from './helpers';
+import { addStyles, clearStyles, getParentPreviewValue, getScheme, setScheme } from './helpers';
 import outlineCSS from './outlineCSS';
 
 
@@ -16,7 +16,8 @@ export const withGlobals = (
 	context: StoryContext<Renderer>,
 ) => {
 	const [ globals ] = useGlobals();
-	const currentValue = globals[PARAM_KEY];
+	// Stories rendered via iframe on a docs page take the value from the docs preview
+	const currentValue = (context.viewMode === "story" && getParentPreviewValue(PARAM_KEY)) || globals[PARAM_KEY];
 	const params = context.parameters[PARAM_KEY];
 
 	// Set classes

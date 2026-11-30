@@ -1,6 +1,6 @@
 import React, { memo, useCallback } from 'react';
 
-import { useGlobals, useParameter } from 'storybook/internal/manager-api';
+import { useGlobals, useParameter } from 'storybook/manager-api';
 import { Button } from 'storybook/internal/components';
 import { StopAltHollowIcon, StopAltIcon, MirrorIcon } from '@storybook/icons';
 
@@ -22,7 +22,7 @@ const getIcon = (scheme: string) => {
 export const Tool = memo(() => {
 	const [ globals, updateGlobals ] = useGlobals();
 
-	const parameters = useParameter(PARAM_KEY, {});
+	const parameters = useParameter<{ enableAutoMode?: boolean }>(PARAM_KEY, {});
 	const currentScheme = globals[PARAM_KEY];
 
 	const toggleScheme = useCallback(

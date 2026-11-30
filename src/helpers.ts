@@ -1,10 +1,8 @@
-import { global } from '@storybook/global';
-
 import { STYLES_ID, SCHEME_CODE_DARK, SCHEME_CODE_LIGHT } from './constants';
 
 
 export const clearStyles = () => {
-	const element = global.document.getElementById(STYLES_ID);
+	const element = globalThis.document.getElementById(STYLES_ID);
 	if (element) {
 		element.remove();
 	}
@@ -12,7 +10,7 @@ export const clearStyles = () => {
 
 
 export const addStyles = (css: string) => {
-	const existingStyle = global.document.getElementById(STYLES_ID);
+	const existingStyle = globalThis.document.getElementById(STYLES_ID);
 
 	if (existingStyle) {
 		if (existingStyle.innerHTML !== css) {
@@ -20,10 +18,10 @@ export const addStyles = (css: string) => {
 		}
 
 	} else {
-		const style = global.document.createElement('style');
+		const style = globalThis.document.createElement('style');
 		style.setAttribute('id', STYLES_ID);
 		style.innerHTML = css;
-		global.document.head.appendChild(style);
+		globalThis.document.head.appendChild(style);
 	}
 };
 
@@ -63,8 +61,8 @@ export const setScheme = (element: Element, theme: string, lightClass: string, d
  */
 export const getParentPreviewValue = (key: string): string | undefined => {
 	try {
-		const parentWindow = global.window.parent;
-		if (!parentWindow || parentWindow === global.window) {
+		const parentWindow = globalThis.window.parent;
+		if (!parentWindow || parentWindow === globalThis.window) {
 			return undefined;
 		}
 

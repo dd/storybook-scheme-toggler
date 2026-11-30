@@ -24,7 +24,7 @@
 
 ## Requirements
 
-Storybook **9** or **10** (`>=9.0.0 <11.0.0`).
+Storybook **9**, **10** or **11** (`>=9.0.0 <12.0.0`).
 
 
 ## Installation

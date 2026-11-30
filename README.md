@@ -24,7 +24,7 @@
 
 ## Requirements
 
-Storybook **9** or **10** (`>=9.0.0 <11.0.0`).
+Storybook **9**, **10** or **11** (`>=9.0.0 <12.0.0`).
 
 
 ## Installation
@@ -74,6 +74,19 @@ export const TwoSchemes = {
 These schemes will not be affected by the toolbar toggle state.
 
 By default, the schemes are displayed in a column layout. If you need them side by side, add the `sbpst-row` class to the `sbpst-scheme_preview` container, and both themes will be arranged horizontally.
+
+
+### Docs with Iframe Stories
+
+Stories rendered in iframes on docs pages (`parameters.docs.story.inline: false`) follow the toolbar toggle as well, no extra configuration needed:
+
+```js
+export default {
+	parameters: {
+		docs: { story: { inline: false, height: '160px' } },
+	},
+};
+```
 
 
 ## Configuration

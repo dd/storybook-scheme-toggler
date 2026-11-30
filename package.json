@@ -16,7 +16,7 @@
   "license": "LGPL-3.0",
   "repository": {
     "type": "git",
-    "url": "git@github.com:dd/storybook-scheme-toggler.git"
+    "url": "git+https://github.com/dd/storybook-scheme-toggler.git"
   },
   "displayName": "Preview Scheme Toggler",
   "type": "module",

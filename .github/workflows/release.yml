@@ -8,6 +8,8 @@ on:
 
 permissions:
   contents: write
+  # npm trusted publishing (OIDC), no NPM_TOKEN needed
+  id-token: write
 
 jobs:
   release:
@@ -36,5 +38,4 @@ jobs:
       - name: Create Release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: npm run release

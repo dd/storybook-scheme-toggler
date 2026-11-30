@@ -1,3 +1,15 @@
+# v2.1.0 (Mon Nov 30 2026)
+
+#### 🚀 Enhancement
+
+- ✨ (toggler): Storybook 11 support and iframe docs [#15](https://github.com/dd/storybook-scheme-toggler/pull/15) ([@dd](https://github.com/dd))
+
+#### Authors: 1
+
+- Dmitry Dobrynin ([@dd](https://github.com/dd))
+
+---
+
 # v2.0.0 (Mon Apr 27 2026)
 
 #### 💥 Breaking Change

@@ -1,0 +1,20 @@
+{
+  "components": {
+    "iframe-docs": {
+      "id": "iframe-docs",
+      "name": "Button",
+      "path": "./src/stories/IframeDocs.stories.jsx",
+      "jsDocTags": {},
+      "description": "Primary UI component for user interaction",
+      "reactComponentMeta": {
+        "displayName": "Button",
+        "exportName": "Button",
+        "filePath": "/home/runner/work/storybook-scheme-toggler/storybook-scheme-toggler/src/stories/Button.tsx",
+        "description": "Primary UI component for user interaction",
+        "jsDocTags": {},
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

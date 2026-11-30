@@ -1,0 +1,72 @@
+{
+  "components": {
+    "preview": {
+      "id": "preview",
+      "name": "Button",
+      "path": "./src/stories/Button.stories.jsx",
+      "import": "import { Button } from 'storybook-preview-scheme-toggler';",
+      "stories": {
+        "preview--preview": {
+          "id": "preview--preview",
+          "name": "Preview",
+          "snippet": "const Preview = () => <Button />;",
+          "template": [
+            "const Preview = () => <Button",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "preview--schemes-preview-column": {
+          "id": "preview--schemes-preview-column",
+          "name": "Schemes Preview Column",
+          "snippet": "const SchemesPreviewColumn = () => <div className=\"sbpst-scheme_preview\">\n\t<div className=\"sbpst-light\">\n\t\t<Button />\n\t</div>\n\t<div className=\"sbpst-dark\">\n\t\t<Button />\n\t</div>\n</div>;",
+          "template": [
+            "const SchemesPreviewColumn = () => <div className=\"sbpst-scheme_preview\">\n\t<div className=\"sbpst-light\">\n\t\t<Button",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "text": ""
+            },
+            " />\n\t</div>\n\t<div className=\"sbpst-dark\">\n\t\t<Button",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "text": ""
+            },
+            " />\n\t</div>\n</div>;"
+          ]
+        },
+        "preview--schemes-preview-row": {
+          "id": "preview--schemes-preview-row",
+          "name": "Schemes Preview Row",
+          "snippet": "const SchemesPreviewRow = () => <div className=\"sbpst-scheme_preview sbpst-row\">\n\t<div className=\"sbpst-light\">\n\t\t<Button />\n\t</div>\n\t<div className=\"sbpst-dark\">\n\t\t<Button />\n\t</div>\n</div>;",
+          "template": [
+            "const SchemesPreviewRow = () => <div className=\"sbpst-scheme_preview sbpst-row\">\n\t<div className=\"sbpst-light\">\n\t\t<Button",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "text": ""
+            },
+            " />\n\t</div>\n\t<div className=\"sbpst-dark\">\n\t\t<Button",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "text": ""
+            },
+            " />\n\t</div>\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

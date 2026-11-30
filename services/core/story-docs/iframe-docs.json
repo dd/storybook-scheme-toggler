@@ -1,0 +1,51 @@
+{
+  "components": {
+    "iframe-docs": {
+      "id": "iframe-docs",
+      "name": "Button",
+      "path": "./src/stories/IframeDocs.stories.jsx",
+      "import": "import { Button } from 'storybook-preview-scheme-toggler';",
+      "stories": {
+        "iframe-docs--primary": {
+          "id": "iframe-docs--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => <Button />;",
+          "template": [
+            "const Primary = () => <Button",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "text": ""
+            },
+            " />;"
+          ]
+        },
+        "iframe-docs--secondary": {
+          "id": "iframe-docs--secondary",
+          "name": "Secondary",
+          "snippet": "const Secondary = () => <Button label=\"Secondary\" />;",
+          "template": [
+            "const Secondary = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Secondary\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label"
+              ],
+              "text": ""
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

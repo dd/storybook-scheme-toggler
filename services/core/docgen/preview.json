@@ -1,0 +1,20 @@
+{
+  "components": {
+    "preview": {
+      "id": "preview",
+      "name": "Button",
+      "path": "./src/stories/Button.stories.jsx",
+      "jsDocTags": {},
+      "description": "Primary UI component for user interaction",
+      "reactComponentMeta": {
+        "displayName": "Button",
+        "exportName": "Button",
+        "filePath": "/home/runner/work/storybook-scheme-toggler/storybook-scheme-toggler/src/stories/Button.tsx",
+        "description": "Primary UI component for user interaction",
+        "jsDocTags": {},
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

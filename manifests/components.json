@@ -1,0 +1,31 @@
+{
+  "v": 1,
+  "components": {
+    "preview": {
+      "id": "preview",
+      "name": "Button",
+      "description": "Primary UI component for user interaction",
+      "docgen": {
+        "$ref": "../services/core/docgen/preview.json#/components/preview"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/preview.json#/components/preview"
+      }
+    },
+    "iframe-docs": {
+      "id": "iframe-docs",
+      "name": "Button",
+      "description": "Primary UI component for user interaction",
+      "docgen": {
+        "$ref": "../services/core/docgen/iframe-docs.json#/components/iframe-docs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/iframe-docs.json#/components/iframe-docs"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

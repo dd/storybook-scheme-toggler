@@ -1,6 +1,10 @@
 /** @type {import('auto').AutoRc} */
 module.exports = {
 	baseBranch: 'main',
+	plugins: [
+		// Publishing uses npm trusted publishing (OIDC): don't write `${NPM_TOKEN}` into .npmrc
+		['npm', { setRcToken: false }],
+	],
 	labels: [
 		{
 			name: 'documentation',
@@ -20,5 +24,4 @@ module.exports = {
 		},
 	],
 	prereleaseBranches: ['next'],
-	versionBranches: true,
 };

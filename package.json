@@ -1,6 +1,6 @@
 {
   "name": "storybook-preview-scheme-toggler",
-  "description": "Storybook 9/10 addon that enables seamless switching between light, dark, and auto (browser-synced) color schemes directly from the toolbar.",
+  "description": "Storybook 9/10/11 addon that enables seamless switching between light, dark, and auto (browser-synced) color schemes directly from the toolbar.",
   "keywords": [
     "storybook-addons",
     "scheme",
@@ -11,12 +11,12 @@
     "dark",
     "light"
   ],
-  "version": "1.0.3",
+  "version": "2.1.0",
   "author": "Dmitry Dobrynin <dd@tovarisch.engineer>",
   "license": "LGPL-3.0",
   "repository": {
     "type": "git",
-    "url": "git@github.com:dd/storybook-scheme-toggler.git"
+    "url": "git+https://github.com/dd/storybook-scheme-toggler.git"
   },
   "displayName": "Preview Scheme Toggler",
   "type": "module",
@@ -43,7 +43,7 @@
   ],
   "scripts": {
     "build": "tsup",
-    "start": "run-p \"build --watch\" \"storybook -p ${APP_PORT:-6009} --quiet --no-open\"",
+    "start": "run-p \"build --watch\" \"storybook -p ${APP_PORT:-6009} --quiet\"",
     "test": "echo \"Error: no test specified\" && exit 1",
     "release": "pnpm build && auto shipit",
     "storybook": "storybook dev -p ${APP_PORT:-6009}",
@@ -81,22 +81,23 @@
     "icon": "https://raw.githubusercontent.com/dd/storybook-scheme-toggler/main/.github/media/storiybook_icon.svg"
   },
   "devDependencies": {
-    "@storybook/addon-docs": "^10.3.5",
-    "@storybook/addon-links": "^10.3.5",
-    "@storybook/react": "^10.3.5",
-    "@storybook/react-vite": "^10.3.5",
+    "@storybook/addon-docs": "11.0.0-rc.2",
+    "@storybook/addon-links": "11.0.0-rc.2",
+    "@storybook/react": "11.0.0-rc.2",
+    "@storybook/react-vite": "11.0.0-rc.2",
     "@vitejs/plugin-react": "^4.7.0",
     "auto": "^11.3.6",
     "gh-pages": "^6.3.0",
     "npm-run-all2": "^7.0.2",
     "react": "^19.2.5",
     "react-dom": "^19.2.5",
-    "storybook": "^10.3.5",
+    "storybook": "11.0.0-rc.2",
     "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
     "vite": "^6.4.2"
   },
   "peerDependencies": {
-    "storybook": ">=9.0.0 <11.0.0"
+    "storybook": ">=9.0.0 <12.0.0"
   },
   "dependencies": {
     "@storybook/icons": "^1.6.0"

@@ -1,4 +1,4 @@
-import { addons, types } from 'storybook/internal/manager-api';
+import { addons, types } from 'storybook/manager-api';
 
 import { Tool } from './components/Tool';
 import { ADDON_ID, TOOL_ID } from './constants';
@@ -14,8 +14,8 @@ addons.register(ADDON_ID, () => {
 	addons.add(TOOL_ID, {
 		title: "Preview Scheme Toggler",
 		type: types.TOOL,
-		// match: ({ viewMode, tabId }) => !tabId && viewMode === 'story',
-		match: ({ tabId }: { tabId: string | undefined }) => !tabId,
+		// Hide on addon tabs (Storybook 9/10). Storybook 11 removed addon tabs and `tabId`.
+		match: (renderData) => !(renderData as { tabId?: string }).tabId,
 		render: Tool,
 	});
 });
